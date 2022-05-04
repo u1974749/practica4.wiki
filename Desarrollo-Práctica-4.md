@@ -5,23 +5,23 @@ LLegué a casa y me puse a trabajar, noches hasta las 3 de la mañana consiguier
 Una cosa a tener en cuenta es que he creado mi propio menú en el botón PhaserStart, por lo que tiene bastantes archivos los cuales los que usan phaser y vue son:
 
 ## HTML:
-> loadPhaser.html: muestra las partidas.
-> optionsPhaser.html: contiene los botones de las opciones.
-> phasergame.html: menu para acceder a los distintos htmls.
-> playPhaser: donde se ejecuta el modo 1 del juego.
-> playPhaserMode2: donde se ejecuta el modo 2 del juego.
+1. > loadPhaser.html: muestra las partidas.
+1. > optionsPhaser.html: contiene los botones de las opciones.
+1. > phasergame.html: menu para acceder a los distintos htmls.
+1. > playPhaser: donde se ejecuta el modo 1 del juego.
+1. > playPhaserMode2: donde se ejecuta el modo 2 del juego.
 
-##JS:
+## JS:
 ### (dentro de scenes)
-> game.js: contiene las funciones del juego del modo 1.
-> gameMode2.js: contiene las funciones del juego del modo 2.
-> loadPhaser.js: contiene las funciones para cargar partidas.
-> optionsPhaser.js: contiene las funciones para el funcionamiento de las opciones.
+1. > game.js: contiene las funciones del juego del modo 1.
+1. > gameMode2.js: contiene las funciones del juego del modo 2.
+1. > loadPhaser.js: contiene las funciones para cargar partidas.
+1. > optionsPhaser.js: contiene las funciones para el funcionamiento de las opciones.
 ### (fuera de scenes)
-> game_info.js: contiene el nombre del usuario.
-> loader.js: contiene el atajo de los url.
-> menu_controller.js: contiene los paths de los htmls.
-> phasergame_controller: controla el guardado de los datos de las partidas.
-> phasergameScene_controller: inicialización de la escena del modo 1.
-> phasergameSceneMode2_controller: inicialización de la escena del modo 2.
+1. > game_info.js: contiene el nombre del usuario.
+1. > loader.js: contiene el atajo de los url.
+1. > menu_controller.js: contiene los paths de los htmls.
+1. > phasergame_controller: controla el guardado de los datos de las partidas.
+1. > phasergameScene_controller: inicialización de la escena del modo 1.
+1. > phasergameSceneMode2_controller: inicialización de la escena del modo 2.
  
